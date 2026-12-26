@@ -1,0 +1,12 @@
+[package]
+name = "everygenai_studio"
+version = "0.1.0"
+edition = "2021"
+description = 'Capability registry, aspect-ratio normalizer, and backoff helpers for multi-model AI video and image workflows.'
+license = "MIT"
+homepage = "https://everygenai.studio/"
+documentation = "https://everygenai.studio/video"
+repository = "https://github.com/lyknjharod-oss/everygenai-studio"
+readme = "README.md"
+
+[dependencies]

@@ -1,0 +1,24 @@
+{
+  "name": "lyknjharod-oss/everygenai-studio",
+  "description": "Capability registry, aspect-ratio normalizer, and backoff helpers for multi-model AI video and image workflows.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://everygenai.studio/",
+  "support": {
+    "docs": "https://everygenai.studio/video"
+  },
+  "authors": [
+    {
+      "name": "Lyknj Harod",
+      "homepage": "https://everygenai.studio/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Lyknjharod\\EverygenaiStudio\\": "src/"
+    }
+  }
+}
